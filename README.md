@@ -256,7 +256,7 @@ Add these units to your project:
 | File | |
 |---|---|
 | `QMAppImgIO_TGA.pas` | this library |
-| [`QM_BaseType.pas`](https://github.com/Qadiany3D/QM3D_Delphi/blob/main/Sources/QM3D/QM_BaseType/QM_BaseType.pas) | base types (primitive types and the `QM_GRAY / GRAYA / RGB / RGBA` pixel records) |
+| [QM_BaseType](https://github.com/Qadiany3D/QM3D_Delphi) | base types (primitive types and the `QM_GRAY / GRAYA / RGB / RGBA` pixel records) |
 
 The units use unit scope names (`System.SysUtils`, `System.Classes`), so Delphi XE2 or newer is required.
 All routines use the `stdcall` calling convention.
